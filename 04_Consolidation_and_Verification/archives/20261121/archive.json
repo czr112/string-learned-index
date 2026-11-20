@@ -1,0 +1,32 @@
+{
+  "format": "lossless-gzip-evidence/v1",
+  "archives": [
+    {
+      "original": "07_Eval_Integration/results/bm_page_read_20261018/commands.log",
+      "archive": "bm_page_read_20261018.commands.log.gz",
+      "original_bytes": 30338576,
+      "archive_bytes": 249579,
+      "original_sha256": "c819ba958d0a4bae97292513e4f71b2cb29ede89b3c2fe5a6d43d89f0a4e4554",
+      "archive_sha256": "20ea025a8040fabee886b3fac3279bc393e8042d5f54205e682e2b93b61c823f",
+      "blob_sha": "6c8f6affe818856228f650942e5c0f0e90ca256c"
+    },
+    {
+      "original": "07_Eval_Integration/results/c2_shortkey_entry_20261018_attempt1_arm_count/commands.log",
+      "archive": "c2_shortkey_entry_20261018_attempt1_arm_count.commands.log.gz",
+      "original_bytes": 25166,
+      "archive_bytes": 3244,
+      "original_sha256": "dc387e99f9946f95026c354165c376430c444bc681b8fd3332ceb1e60e03b76b",
+      "archive_sha256": "e95857fddf1880ddb997029073ed3772ca63c23b4ff676f645e85258d2a0b75d",
+      "blob_sha": "4ec076eeb4e269ea6a0cfbcb857e523f71face24"
+    },
+    {
+      "original": "07_Eval_Integration/results/c2_shortkey_entry_20261018_attempt2_aa_key/commands.log",
+      "archive": "c2_shortkey_entry_20261018_attempt2_aa_key.commands.log.gz",
+      "original_bytes": 165282,
+      "archive_bytes": 13761,
+      "original_sha256": "59d9b07fcf72cbce806289860ad9b6177b5d160d2d2dda47e3e5ee3f7edc5ac8",
+      "archive_sha256": "03dc27eeba750e33621ef20cfce272c9153dffeb8782c0ca95398d71615b1936",
+      "blob_sha": "b1dde24d076d9e6822cf6aab7a013eb82c2a2eb8"
+    }
+  ]
+}
