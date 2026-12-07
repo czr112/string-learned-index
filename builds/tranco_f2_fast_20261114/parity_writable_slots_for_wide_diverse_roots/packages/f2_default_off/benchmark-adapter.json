@@ -1,0 +1,15 @@
+{
+  "contract": "string-index/v1",
+  "id": "f2-default-off",
+  "source_dir": "../../adapter",
+  "cmake_target": "f2_arena_adapter",
+  "factory_header": "f2_adapter.hpp",
+  "factory_symbol": "make_bm_tx_experiment_index",
+  "source_identity": {
+    "source_lock_sha256": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+    "arena_local": false,
+    "default_project_changed": false,
+    "local_insert_edits_blocks": false,
+    "lookup_default": "base"
+  }
+}

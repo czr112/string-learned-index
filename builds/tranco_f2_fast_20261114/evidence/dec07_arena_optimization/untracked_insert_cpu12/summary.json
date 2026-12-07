@@ -1,0 +1,118 @@
+{
+  "plan_sha256": "9773f6907d6ad2c88ef09fdaf51fc50db15fac32f9cc07d8830e8eebba14e7e2",
+  "cases": {
+    "tranco_262144_insert_proportional": {
+      "ratios": {
+        "ns_per_op": {
+          "cache_guard_repeat/cache_guard": {
+            "paired_median": 0.997664810911354,
+            "ci95": [
+              0.9677295416795961,
+              1.018338568163314
+            ]
+          },
+          "untracked/cache_guard": {
+            "paired_median": 0.9704970399376782,
+            "ci95": [
+              0.9282307745712455,
+              1.139823700970937
+            ]
+          },
+          "untracked/cache_guard_repeat": {
+            "paired_median": 0.984204250041979,
+            "ci95": [
+              0.9553274129499969,
+              1.1123223427808882
+            ]
+          },
+          "untracked/combined": {
+            "paired_median": 0.9678460789445824,
+            "ci95": [
+              0.9380743065763584,
+              1.1253774130238452
+            ]
+          }
+        },
+        "median_replay_ns_per_op": {
+          "cache_guard_repeat/cache_guard": {
+            "paired_median": 1.0032112727180102,
+            "ci95": [
+              0.975510015496236,
+              1.0096924864953984
+            ]
+          },
+          "untracked/cache_guard": {
+            "paired_median": 0.960541236443495,
+            "ci95": [
+              0.9265766776786499,
+              1.1140280737043649
+            ]
+          },
+          "untracked/cache_guard_repeat": {
+            "paired_median": 0.9706934150599165,
+            "ci95": [
+              0.9510592606768931,
+              1.074506549241189
+            ]
+          },
+          "untracked/combined": {
+            "paired_median": 0.9573597320776901,
+            "ci95": [
+              0.9436937529642333,
+              1.0936554347564058
+            ]
+          }
+        },
+        "build_ns": {
+          "cache_guard_repeat/cache_guard": {
+            "paired_median": 0.9931533380133417,
+            "ci95": [
+              0.9591788674946279,
+              1.0323997355716994
+            ]
+          },
+          "untracked/cache_guard": {
+            "paired_median": 1.0086900237614054,
+            "ci95": [
+              0.9488898464660198,
+              1.1373168088226517
+            ]
+          },
+          "untracked/cache_guard_repeat": {
+            "paired_median": 1.0007491917148252,
+            "ci95": [
+              0.9778579578651274,
+              1.1312001212303608
+            ]
+          },
+          "untracked/combined": {
+            "paired_median": 0.9994194318076863,
+            "ci95": [
+              0.9630550238162885,
+              1.1300943177487799
+            ]
+          }
+        }
+      },
+      "observations": 36,
+      "sample_sha256": "7c20260d9107764a6c422650dd7124329ccbb6a9072c07b69701a91f7680f00f",
+      "medians": {
+        "cache_guard": {
+          "ns_per_op": 136.8818359375,
+          "median_replay_ns_per_op": 137.087890625,
+          "build_ns": 4819500.0
+        },
+        "cache_guard_repeat": {
+          "ns_per_op": 136.074951171875,
+          "median_replay_ns_per_op": 135.509765625,
+          "build_ns": 4853218.75
+        },
+        "untracked": {
+          "ns_per_op": 132.352783203125,
+          "median_replay_ns_per_op": 131.1796875,
+          "build_ns": 4923906.25
+        }
+      }
+    }
+  }
+}

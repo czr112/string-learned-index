@@ -1,0 +1,4 @@
+{
+  "source_lock": "16ac2c8cead73730980706b21dd8c9a9904d9bb0aadc0bd3250ea85b5f0fc033",
+  "change": "Preserve the existing direct slot cache when choosing first wide-page block tail growth."
+}

@@ -1,0 +1,4 @@
+{
+  "source_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+  "change": "Reserve the final bounded arena capacity on wide pages outside the slot directory."
+}

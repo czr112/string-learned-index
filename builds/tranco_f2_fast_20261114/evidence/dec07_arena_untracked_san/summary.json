@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "source_lock": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b",
+  "asan": "detect_leaks=0:halt_on_error=1:abort_on_error=0",
+  "ubsan": "halt_on_error=1:print_stacktrace=1",
+  "tests": {
+    "f2_contract_off": "b64431c541171351678b33a7900e17cbd6850ec9446b7d15544514b52654e697",
+    "f2_contract_on": "25a61640f805d54baffd5871c69bc8e4b138120fced67a5c21ddfa25a70ddfd2",
+    "f2_adapter_functional": "fe7fb404a961bcc8add3fc5ee3dceb6021032694fb1bcb92a33ba23fa09b8875",
+    "f2_core_functional": "be23b0102ab4fb92834a2d939ef4b2760276ee519370b56095033cbdcb1af16c"
+  },
+  "controls": {
+    "address": "AddressSanitizer: heap-buffer-overflow",
+    "undefined": "runtime error: signed integer overflow"
+  },
+  "asan_runtime_sha256": "27145e24a73b0752d1c4fb7f0005e4995711f389d4d6d4a28c53c56e41e79467",
+  "asan_imports_sha256": "df8686a048aa7872d534d7d46ad9c3f6e8eb8fe2e0aab9d3acde2f1e4ca127d6",
+  "cpp_allocator_imports_omitted": [
+    "_ZdaPv",
+    "_ZdaPvRKSt9nothrow_t",
+    "_ZdaPvSt11align_val_t",
+    "_ZdaPvSt11align_val_tRKSt9nothrow_t",
+    "_ZdaPvy",
+    "_ZdaPvySt11align_val_t",
+    "_ZdlPv",
+    "_ZdlPvRKSt9nothrow_t",
+    "_ZdlPvSt11align_val_t",
+    "_ZdlPvSt11align_val_tRKSt9nothrow_t",
+    "_ZdlPvy",
+    "_ZdlPvySt11align_val_t",
+    "_Znay",
+    "_ZnayRKSt9nothrow_t",
+    "_ZnaySt11align_val_t",
+    "_ZnaySt11align_val_tRKSt9nothrow_t",
+    "_Znwy",
+    "_ZnwyRKSt9nothrow_t",
+    "_ZnwySt11align_val_t",
+    "_ZnwySt11align_val_tRKSt9nothrow_t"
+  ],
+  "runner": "0fa96d80bab05bc9e692ab200601f07efad90f3264d79a793e0b275ccda556a3",
+  "runtime_path": [
+    "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\native_sanitizer_toolchain\\llvm-mingw-20261104-ucrt-x86_64\\bin",
+    "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\native_sanitizer_toolchain\\llvm-mingw-20261104-ucrt-x86_64\\x86_64-w64-mingw32\\bin"
+  ],
+  "runner_source": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\benchmark_e0b1d24\\runner_source",
+  "runner_source_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+  "compiler": "D:/StringLearnedIndex_Workspace/builds/tranco_f2_fast_20261114/evidence/native_sanitizer_toolchain/llvm-mingw-20261104-ucrt-x86_64/bin/clang++.exe",
+  "compiler_sha256": "d05fee2c3f79b15d998d3c3413c76aabd416ec789edff89c8f698a8be44a3970"
+}

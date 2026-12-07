@@ -1,0 +1,19 @@
+{
+  "base_lock": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+  "candidate_lock": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b",
+  "file_count": 45,
+  "changes": [
+    "PARENT.json",
+    "SOURCE_LOCK.json",
+    "adapter/adapter_identity.hpp",
+    "adapter/source_identity.cmake",
+    "packages/f2_arena_local/benchmark-adapter.json",
+    "packages/f2_default_off/benchmark-adapter.json",
+    "source/local_index.hpp",
+    "source/local_page_ops.hpp"
+  ],
+  "patch_sha256": "c0cbb507840e7ebf3fde791ec6571f076cb9cd5283dc1ccce2743ce936007074",
+  "applied": "builds/tranco_f2_fast_20261114/r259_untracked_growth_final",
+  "byte_identical": true,
+  "git_apply_reverse_check": "passed"
+}

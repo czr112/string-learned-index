@@ -1,0 +1,93 @@
+{
+  "sanitizer_sha256": "96f8050ebc84fce6073ee04e9d9b628273372acb9c69cd8e94670236b1c81e62",
+  "cases": {
+    "tranco_262144_read80_insert20_proportional": [
+      11431831622801610318,
+      [
+        {
+          "find_hits": 92160,
+          "find_misses": 10240,
+          "insert_inserted": 25599,
+          "insert_already_exists": 1,
+          "update_updated": 0,
+          "update_not_found": 0,
+          "erase_erased": 0,
+          "erase_not_found": 0,
+          "scan_calls": 0,
+          "scan_rows": 0
+        },
+        {
+          "initial_key_count": 131072,
+          "final_key_count": 156671,
+          "touched_keys": 96345
+        }
+      ]
+    ],
+    "tranco_16384_mixed_zipf": [
+      11261761392012895368,
+      [
+        {
+          "find_hits": 720,
+          "find_misses": 80,
+          "insert_inserted": 399,
+          "insert_already_exists": 1,
+          "update_updated": 299,
+          "update_not_found": 1,
+          "erase_erased": 299,
+          "erase_not_found": 1,
+          "scan_calls": 200,
+          "scan_rows": 3200
+        },
+        {
+          "initial_key_count": 8192,
+          "final_key_count": 8292,
+          "touched_keys": 776
+        }
+      ]
+    ],
+    "tranco_16384_mixed_hotspot": [
+      2591739975109394349,
+      [
+        {
+          "find_hits": 720,
+          "find_misses": 80,
+          "insert_inserted": 399,
+          "insert_already_exists": 1,
+          "update_updated": 299,
+          "update_not_found": 1,
+          "erase_erased": 299,
+          "erase_not_found": 1,
+          "scan_calls": 200,
+          "scan_rows": 3200
+        },
+        {
+          "initial_key_count": 8192,
+          "final_key_count": 8292,
+          "touched_keys": 1220
+        }
+      ]
+    ],
+    "words_16384_mixed_hotspot": [
+      4352182208582998702,
+      [
+        {
+          "find_hits": 720,
+          "find_misses": 80,
+          "insert_inserted": 399,
+          "insert_already_exists": 1,
+          "update_updated": 299,
+          "update_not_found": 1,
+          "erase_erased": 299,
+          "erase_not_found": 1,
+          "scan_calls": 200,
+          "scan_rows": 3200
+        },
+        {
+          "initial_key_count": 8192,
+          "final_key_count": 8292,
+          "touched_keys": 1220
+        }
+      ]
+    ]
+  }
+}

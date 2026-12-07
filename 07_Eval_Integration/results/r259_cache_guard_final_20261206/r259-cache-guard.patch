@@ -1,0 +1,133 @@
+diff --git a/PARENT.json b/PARENT.json
+index 97c9949..2bfcb56 100644
+--- a/PARENT.json
++++ b/PARENT.json
+@@ -1,4 +1,4 @@
+ {
+-  "source_lock": "5cf95e45bc84793da04ccdcb89c80898f5dfeb0265c3b8a358ed6862bb1f5527",
+-  "change": "Apply bounded writable hints to wide roots with varied numeric heads and longer keys"
++  "source_lock": "16ac2c8cead73730980706b21dd8c9a9904d9bb0aadc0bd3250ea85b5f0fc033",
++  "change": "Preserve the existing direct slot cache when choosing first wide-page block tail growth."
+ }
+diff --git a/SOURCE_LOCK.json b/SOURCE_LOCK.json
+index 8ecd0c4..3b9b597 100644
+--- a/SOURCE_LOCK.json
++++ b/SOURCE_LOCK.json
+@@ -1,5 +1,5 @@
+ {
+-  "id": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
++  "id": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+   "files": {
+     "source/bm_arena_query_work.hpp": "6ac6ad30e45465a93e5e7a635f31d3fb0a114620538a2cd2b97a51eb4ee47127",
+     "source/bm_insert_work.hpp": "2d94284e654ad5d96138aceb7bf676085a29cbf0cd45f439d60c0a3f33afca6f",
+@@ -9,9 +9,9 @@
+     "source/joint_index.hpp": "df296e7497b2910158344c3c2597341d5fdfe8fb21143ba69b286275cf78ab6f",
+     "source/joint_page_core.hpp": "5910fcb7f6b2dc6654613457fd5a2bc62b45a389db360ba13b93ecad7932fc13",
+     "source/local_f2_factory.hpp": "b726246345e96f7a632522778b885cd5b5816e3f938604dc3fb6ce90a535a1e1",
+-    "source/local_index.hpp": "4a4c0ce0b49ff07480d6e3e402cb8e24703c8ba8680cbb6b774b55562e8c186a",
++    "source/local_index.hpp": "87f3b35d0fc10bea64a9ddd2bb5ccf9fdea37abace6d0097f14f5a3457386fc1",
+     "source/local_page_core.hpp": "c813b4afc3b9c69df5e776496e7182c15619b7aa145e3f2a7bfc641205f73e12",
+-    "source/local_page_ops.hpp": "533da2ca15100607a22bf4d1c2cb721ae797b3a2755445cd87e62a0b150eb11d",
++    "source/local_page_ops.hpp": "ecebc66057a2a7e7323c2344738dbc68d9d111167ba28bc21f35955dfdae2a6f",
+     "source/static_physical_index.hpp": "238b77bbc37696845d8820b2ae72123eb1811b356d530b2065cba8cceabdcc57",
+     "source/suffix_arena.hpp": "4cbf9920a4d2a29d6d7bb9fd9c6c072a5f665fbec33b85355c1b737b516345b6",
+     "source/contract/index_contract.h": "d63a75ce6832df8af19dff1aa02d25524034fa38ffbe7e10f50b3d9f8c69b785",
+diff --git a/adapter/adapter_identity.hpp b/adapter/adapter_identity.hpp
+index 3b00180..fa4be6b 100644
+--- a/adapter/adapter_identity.hpp
++++ b/adapter/adapter_identity.hpp
+@@ -1,5 +1,5 @@
+ #pragma once
+-#define F2_INTEGRATION_SOURCE_LOCK "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a"
++#define F2_INTEGRATION_SOURCE_LOCK "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d"
+ #define F2_INTEGRATION_ADAPTER_SHA "7f3798b04e329db32ab9a0f6ce6910bfea099991c6abc9d0bf605c2b005ed2cf"
+ #define BM_MODEL_COMMIT "3894c767338a865d2920ba5e21283827fea1d803"
+ #define BM_TX_CORE_SHA256 F2_INTEGRATION_SOURCE_LOCK
+diff --git a/adapter/source_identity.cmake b/adapter/source_identity.cmake
+index b56056c..9a1c613 100644
+--- a/adapter/source_identity.cmake
++++ b/adapter/source_identity.cmake
+@@ -32,7 +32,7 @@ if(NOT actual STREQUAL "b726246345e96f7a632522778b885cd5b5816e3f938604dc3fb6ce90
+  message(FATAL_ERROR "Source identity changed: source/local_f2_factory.hpp")
+ endif()
+ file(SHA256 "${ROOT}/source/local_index.hpp" actual)
+-if(NOT actual STREQUAL "4a4c0ce0b49ff07480d6e3e402cb8e24703c8ba8680cbb6b774b55562e8c186a")
++if(NOT actual STREQUAL "87f3b35d0fc10bea64a9ddd2bb5ccf9fdea37abace6d0097f14f5a3457386fc1")
+  message(FATAL_ERROR "Source identity changed: source/local_index.hpp")
+ endif()
+ file(SHA256 "${ROOT}/source/local_page_core.hpp" actual)
+@@ -40,7 +40,7 @@ if(NOT actual STREQUAL "c813b4afc3b9c69df5e776496e7182c15619b7aa145e3f2a7bfc6412
+  message(FATAL_ERROR "Source identity changed: source/local_page_core.hpp")
+ endif()
+ file(SHA256 "${ROOT}/source/local_page_ops.hpp" actual)
+-if(NOT actual STREQUAL "533da2ca15100607a22bf4d1c2cb721ae797b3a2755445cd87e62a0b150eb11d")
++if(NOT actual STREQUAL "ecebc66057a2a7e7323c2344738dbc68d9d111167ba28bc21f35955dfdae2a6f")
+  message(FATAL_ERROR "Source identity changed: source/local_page_ops.hpp")
+ endif()
+ file(SHA256 "${ROOT}/source/static_physical_index.hpp" actual)
+diff --git a/packages/f2_arena_local/benchmark-adapter.json b/packages/f2_arena_local/benchmark-adapter.json
+index f4ab0c8..a09a608 100644
+--- a/packages/f2_arena_local/benchmark-adapter.json
++++ b/packages/f2_arena_local/benchmark-adapter.json
+@@ -6,7 +6,7 @@
+   "factory_header": "f2_adapter.hpp",
+   "factory_symbol": "make_f2_arena_local_index",
+   "source_identity": {
+-    "source_lock_sha256": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
++    "source_lock_sha256": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+     "arena_local": true,
+     "default_project_changed": false,
+     "local_insert_edits_blocks": true,
+diff --git a/packages/f2_default_off/benchmark-adapter.json b/packages/f2_default_off/benchmark-adapter.json
+index 8ee052b..16812e5 100644
+--- a/packages/f2_default_off/benchmark-adapter.json
++++ b/packages/f2_default_off/benchmark-adapter.json
+@@ -6,7 +6,7 @@
+   "factory_header": "f2_adapter.hpp",
+   "factory_symbol": "make_bm_tx_experiment_index",
+   "source_identity": {
+-    "source_lock_sha256": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
++    "source_lock_sha256": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+     "arena_local": false,
+     "default_project_changed": false,
+     "local_insert_edits_blocks": false,
+diff --git a/source/local_index.hpp b/source/local_index.hpp
+index ec1db9a..a1b333f 100644
+--- a/source/local_index.hpp
++++ b/source/local_index.hpp
+@@ -987,8 +987,10 @@ class Index{
+         Edit::Insertion change;
+         const bool allow_tail = config_.reserve_growth && page.page_prefix().empty() &&
+                                 next.n <= 640 && next.L / next.n >= 24;
++        const bool preserve_slot_cache = node.lookup_page != untracked_page &&
++            lookup_.pages[node.lookup_page].live.block_count != 0;
+         change.prepare(page, position, next, capacity, allow_tail,
+-                       config_.reserve_growth && !config_.indexed_initial_load);
++                       config_.reserve_growth && !config_.indexed_initial_load, preserve_slot_cache);
+         stage(joint_heap::Stage::validate);
+         change.validate(page, position, next);
+         const bool refresh_hints = position.split && track_split_slots &&
+diff --git a/source/local_page_ops.hpp b/source/local_page_ops.hpp
+index 81086a4..fc74d42 100644
+--- a/source/local_page_ops.hpp
++++ b/source/local_page_ops.hpp
+@@ -144,13 +144,16 @@ struct LocalEdit{
+     public:
+         void prepare(const Page& page, const InsertPosition& pos, const Page::Geometry& after,
+                      std::size_t block_capacity, bool allow_arena_tail = false,
+-                     bool allow_block_tail = false) {
++                     bool allow_block_tail = false, bool preserve_slot_cache = false) {
+             prepare_arena(page, pos, after, allow_arena_tail);
+             if (pos.split) {
+                 if (page.region_.count == page.block_capacity()) {
++                    const bool small_unprefixed = page.region_.prefix.empty() && page.size_ <= 768 &&
++                        page.region_.count >= 16 && page.region_.count <= 48;
++                    // Keep a cached page contiguous when admitting wide-page growth.
++                    const bool wide = page.region_.count >= 48 && !preserve_slot_cache;
+                     expand_tail_ = page.region_.tail_start != Page::PageRegion::no_tail ||
+-                        (allow_block_tail && page.region_.prefix.empty() && page.size_ <= 768 &&
+-                         page.region_.count >= 16 && page.region_.count <= 48);
++                        (allow_block_tail && (wide || small_unprefixed));
+                     // Keep the original array and physical IDs when the page
+                     // has grown a tail. Only the tail is copied on later growth.
+                     if (expand_tail_) {

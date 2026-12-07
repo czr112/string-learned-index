@@ -1,0 +1,248 @@
+{
+  "cpu": 12,
+  "seed": 2026430600,
+  "orders": {
+    "tranco_262144_insert_proportional": [
+      [
+        "untracked",
+        "cache_guard",
+        "cache_guard_repeat"
+      ],
+      [
+        "cache_guard_repeat",
+        "cache_guard",
+        "untracked"
+      ],
+      [
+        "cache_guard",
+        "untracked",
+        "cache_guard_repeat"
+      ],
+      [
+        "untracked",
+        "cache_guard_repeat",
+        "cache_guard"
+      ],
+      [
+        "cache_guard_repeat",
+        "untracked",
+        "cache_guard"
+      ],
+      [
+        "cache_guard",
+        "cache_guard_repeat",
+        "untracked"
+      ],
+      [
+        "cache_guard_repeat",
+        "cache_guard",
+        "untracked"
+      ],
+      [
+        "cache_guard_repeat",
+        "untracked",
+        "cache_guard"
+      ],
+      [
+        "cache_guard",
+        "untracked",
+        "cache_guard_repeat"
+      ],
+      [
+        "untracked",
+        "cache_guard_repeat",
+        "cache_guard"
+      ],
+      [
+        "untracked",
+        "cache_guard",
+        "cache_guard_repeat"
+      ],
+      [
+        "cache_guard",
+        "cache_guard_repeat",
+        "untracked"
+      ]
+    ]
+  },
+  "cell": {
+    "tranco_262144_insert_proportional": {
+      "mixed": true,
+      "operations": 128000,
+      "rows_sha256": "06d1de3231b466b74a0ec935e0db236a5e3b87b02e832dc5599e00b7c059caae",
+      "trace_sha256": "4b8155df76a1b4abb7124acadedd28532c6d7e4d21d42cdcd3c2683d6b27bb57",
+      "rows": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\long_growth_inputs\\tranco_262144_insert_proportional\\rows.bin",
+      "trace": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\long_growth_inputs\\tranco_262144_insert_proportional\\operations.bin",
+      "initial_rows": 131072,
+      "corpus": "tranco",
+      "dataset": "tranco_262144",
+      "workload": "insert_proportional",
+      "input_source": "../../compact_probe_inputs.json",
+      "input_source_sha256": "ed0b023923fe9e4430ca0f2e11a93e06c86d7d880e7cd8711aee741cb98e19bd",
+      "measurement": {
+        "repeats": 4,
+        "latency_samples": 0
+      }
+    }
+  },
+  "arms": {
+    "cache_guard": {
+      "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\dec05_r259_zipf_guard_rel\\compact\\build\\string_index_static_runner.exe",
+      "identity": {
+        "schema": "string-index-build-identity/v1",
+        "adapter_manifest_sha256": "9d678f8d4bb3b025fd84d5f9973ef6260e5e76b5819cceb639cadeb403010b22",
+        "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+        "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+        "runner_sources_sha256": {
+          "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+        },
+        "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+        "adapter_declared_source_identity": {
+          "source_lock_sha256": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+          "arena_local": true,
+          "default_project_changed": false,
+          "local_insert_edits_blocks": true,
+          "lookup_default": "compact"
+        },
+        "external_source_git": {
+          "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+          "tracked_dirty": false,
+          "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+        },
+        "external_source_tree_sha256": null,
+        "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+        "compiler": {
+          "path": "D:/DevTools/mingw64/bin/g++.exe",
+          "id": "GNU",
+          "version": "15.2.0"
+        },
+        "configuration": {
+          "generator": "Ninja",
+          "build_type": "Release",
+          "cxx_standard": "17",
+          "cxx_extensions": false,
+          "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+          "cxx_release_flags": "-O3 -DNDEBUG",
+          "exe_linker_flags": "",
+          "cmake_arguments": [
+            "-DCMAKE_BUILD_TYPE=Release"
+          ]
+        },
+        "runner_binary_sha256": "c6f6b726255b496288c614337beba92afe4952b4e804ec201f9759bfb0c5190d"
+      },
+      "source_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d"
+    },
+    "cache_guard_repeat": {
+      "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\dec05_r259_zipf_guard_rel\\compact\\build\\string_index_static_runner.exe",
+      "identity": {
+        "schema": "string-index-build-identity/v1",
+        "adapter_manifest_sha256": "9d678f8d4bb3b025fd84d5f9973ef6260e5e76b5819cceb639cadeb403010b22",
+        "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+        "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+        "runner_sources_sha256": {
+          "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+        },
+        "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+        "adapter_declared_source_identity": {
+          "source_lock_sha256": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+          "arena_local": true,
+          "default_project_changed": false,
+          "local_insert_edits_blocks": true,
+          "lookup_default": "compact"
+        },
+        "external_source_git": {
+          "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+          "tracked_dirty": false,
+          "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+        },
+        "external_source_tree_sha256": null,
+        "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+        "compiler": {
+          "path": "D:/DevTools/mingw64/bin/g++.exe",
+          "id": "GNU",
+          "version": "15.2.0"
+        },
+        "configuration": {
+          "generator": "Ninja",
+          "build_type": "Release",
+          "cxx_standard": "17",
+          "cxx_extensions": false,
+          "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+          "cxx_release_flags": "-O3 -DNDEBUG",
+          "exe_linker_flags": "",
+          "cmake_arguments": [
+            "-DCMAKE_BUILD_TYPE=Release"
+          ]
+        },
+        "runner_binary_sha256": "c6f6b726255b496288c614337beba92afe4952b4e804ec201f9759bfb0c5190d"
+      },
+      "source_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d"
+    },
+    "untracked": {
+      "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\dec07_arena_optimization\\untracked\\release\\build\\string_index_static_runner.exe",
+      "identity": {
+        "schema": "string-index-build-identity/v1",
+        "adapter_manifest_sha256": "5b1297d32abcd7c6c8c7220bac673d85ffd184e15b8f07a1218dc69f0d9ef4f6",
+        "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+        "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+        "runner_sources_sha256": {
+          "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+        },
+        "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+        "adapter_declared_source_identity": {
+          "source_lock_sha256": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b",
+          "arena_local": true,
+          "default_project_changed": false,
+          "local_insert_edits_blocks": true,
+          "lookup_default": "compact"
+        },
+        "external_source_git": {
+          "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+          "tracked_dirty": false,
+          "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+        },
+        "external_source_tree_sha256": null,
+        "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+        "compiler": {
+          "path": "D:/DevTools/mingw64/bin/g++.exe",
+          "id": "GNU",
+          "version": "15.2.0"
+        },
+        "configuration": {
+          "generator": "Ninja",
+          "build_type": "Release",
+          "cxx_standard": "17",
+          "cxx_extensions": false,
+          "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+          "cxx_release_flags": "-O3 -DNDEBUG",
+          "exe_linker_flags": "",
+          "cmake_arguments": [
+            "-DCMAKE_BUILD_TYPE=Release"
+          ]
+        },
+        "runner_binary_sha256": "3093d2cd4360ce7c8c86af2dabd786bf4ff3cb2f16126367e28959f95863c605"
+      },
+      "source_lock": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b"
+    }
+  },
+  "repeats": {
+    "tranco_262144_insert_proportional": 16
+  },
+  "parameters": [
+    [
+      "reserve_growth",
+      "on"
+    ],
+    [
+      "indexed_initial_load",
+      "off"
+    ]
+  ],
+  "driver_sha256": "f37681eb97112b8f84fea3d31d255822a8748d980ae57df3f30da89c01b65b99"
+}

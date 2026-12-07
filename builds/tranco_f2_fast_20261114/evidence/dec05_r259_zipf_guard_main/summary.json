@@ -1,0 +1,649 @@
+{
+  "plan_sha256": "428e2fe4130603ed5e113cfea7254fbdb3eb7603dfc86c683b0c2e7f04375700",
+  "cases": {
+    "tranco_262144_read80_insert20_proportional": {
+      "ratios": {
+        "ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 1.0040098040887684,
+            "ci95": [
+              0.9731684841939687,
+              1.0170513396198173
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9460220123699535,
+            "ci95": [
+              0.9110966904607398,
+              0.95291988431743
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9290497870935799,
+            "ci95": [
+              0.9104747835956007,
+              0.960303329036172
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 0.9236812378602448,
+            "ci95": [
+              0.903716433206504,
+              0.9353162209642787
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9154179986723763,
+            "ci95": [
+              0.904363388185334,
+              0.9357598126543576
+            ]
+          }
+        },
+        "median_replay_ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 1.0038012668979828,
+            "ci95": [
+              0.991254494218249,
+              1.0218174638432302
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9344221218552867,
+            "ci95": [
+              0.9139597378718589,
+              0.9432844661631867
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9308999791375856,
+            "ci95": [
+              0.9081885856079405,
+              0.9465396764621422
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 0.9282053740996146,
+            "ci95": [
+              0.9141649664820752,
+              0.9403852786126028
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9180059768783116,
+            "ci95": [
+              0.9111305797236964,
+              0.9335849426526811
+            ]
+          }
+        },
+        "build_ns": {
+          "R259_repeat/R259": {
+            "paired_median": 1.0183893853111499,
+            "ci95": [
+              0.9922734977133902,
+              1.052901429649494
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0227487371596076,
+            "ci95": [
+              1.0036294149331828,
+              1.0514819087664704
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9995335562484997,
+            "ci95": [
+              0.9737531304554675,
+              1.025633481653827
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.010705588636978,
+            "ci95": [
+              0.988810372688332,
+              1.0275665522378392
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9924899610899404,
+            "ci95": [
+              0.9689632662779686,
+              1.015720571856342
+            ]
+          }
+        }
+      },
+      "medians": {
+        "R259": {
+          "ns_per_op": 80.633056640625,
+          "median_replay_ns_per_op": 80.18359375,
+          "build_ns": 4875546.875
+        },
+        "R259_repeat": {
+          "ns_per_op": 80.8228759765625,
+          "median_replay_ns_per_op": 80.234375,
+          "build_ns": 4936187.5
+        },
+        "block_tail": {
+          "ns_per_op": 74.7652587890625,
+          "median_replay_ns_per_op": 74.509765625,
+          "build_ns": 4925828.125
+        },
+        "cache_guard": {
+          "ns_per_op": 74.3580322265625,
+          "median_replay_ns_per_op": 73.98828125,
+          "build_ns": 4899281.25
+        }
+      },
+      "signature": [
+        11431831622801610318,
+        [
+          {
+            "find_hits": 92160,
+            "find_misses": 10240,
+            "insert_inserted": 25599,
+            "insert_already_exists": 1,
+            "update_updated": 0,
+            "update_not_found": 0,
+            "erase_erased": 0,
+            "erase_not_found": 0,
+            "scan_calls": 0,
+            "scan_rows": 0
+          },
+          {
+            "initial_key_count": 131072,
+            "final_key_count": 156671,
+            "touched_keys": 96345
+          }
+        ]
+      ],
+      "observations": 64,
+      "sample_sha256": "ff228b963aeea285a57e226af45719ba79dbb27323ace2fcad23ff061c583834"
+    },
+    "tranco_16384_mixed_zipf": {
+      "ratios": {
+        "ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 1.01379227369211,
+            "ci95": [
+              1.0036519871106337,
+              1.0177686708667197
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0353337829679914,
+            "ci95": [
+              1.0212202399074468,
+              1.042344772001612
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.020572265823978,
+            "ci95": [
+              1.0133920159531353,
+              1.0251651174168297
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.0036241256289915,
+            "ci95": [
+              0.9922243311087982,
+              1.0087329506881442
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9896656412572808,
+            "ci95": [
+              0.9857038790748498,
+              0.9954322604220591
+            ]
+          }
+        },
+        "median_replay_ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 1.0130140280561122,
+            "ci95": [
+              1.0079681274900398,
+              1.016
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0318725099601593,
+            "ci95": [
+              1.0239043824701195,
+              1.0370205923294773
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.0216461288072543,
+            "ci95": [
+              1.0158102766798418,
+              1.025544233441408
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.0,
+            "ci95": [
+              0.9960159362549801,
+              1.002004008016032
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.984313725490196,
+            "ci95": [
+              0.984251968503937,
+              0.9881422924901185
+            ]
+          }
+        },
+        "build_ns": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9893684454508028,
+            "ci95": [
+              0.9745547073791349,
+              0.9942802778003781
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0088614995411143,
+            "ci95": [
+              0.9957985847864543,
+              1.0343512584062622
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.0140199049729057,
+            "ci95": [
+              1.0040131222728286,
+              1.0307240266998818
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.01474675807325,
+            "ci95": [
+              1.0078263852078202,
+              1.0311857544991618
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 1.032288734274304,
+            "ci95": [
+              1.0192034812222117,
+              1.0391608446783256
+            ]
+          }
+        }
+      },
+      "medians": {
+        "R259": {
+          "ns_per_op": 127.234375,
+          "median_replay_ns_per_op": 125.375,
+          "build_ns": 249789.0625
+        },
+        "R259_repeat": {
+          "ns_per_op": 128.74609375,
+          "median_replay_ns_per_op": 126.875,
+          "build_ns": 245960.9375
+        },
+        "block_tail": {
+          "ns_per_op": 131.474609375,
+          "median_replay_ns_per_op": 129.5,
+          "build_ns": 250480.46875
+        },
+        "cache_guard": {
+          "ns_per_op": 127.578125,
+          "median_replay_ns_per_op": 125.0,
+          "build_ns": 253152.34375
+        }
+      },
+      "signature": [
+        11261761392012895368,
+        [
+          {
+            "find_hits": 720,
+            "find_misses": 80,
+            "insert_inserted": 399,
+            "insert_already_exists": 1,
+            "update_updated": 299,
+            "update_not_found": 1,
+            "erase_erased": 299,
+            "erase_not_found": 1,
+            "scan_calls": 200,
+            "scan_rows": 3200
+          },
+          {
+            "initial_key_count": 8192,
+            "final_key_count": 8292,
+            "touched_keys": 776
+          }
+        ]
+      ],
+      "observations": 64,
+      "sample_sha256": "f02acf0f864dae86e818157c630de4264b75dbe2e45e78f44d260e9594cea55e"
+    },
+    "tranco_16384_mixed_hotspot": {
+      "ratios": {
+        "ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9984532705845144,
+            "ci95": [
+              0.9885663242518982,
+              1.0089384476318486
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0005357043313583,
+            "ci95": [
+              0.9937855270521014,
+              1.0076952376784913
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.0009980159897502,
+            "ci95": [
+              0.998062535395988,
+              1.0037183567837702
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.0044859964590165,
+            "ci95": [
+              0.9938067589697782,
+              1.0162078417351925
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 1.0052230683659364,
+            "ci95": [
+              0.9902146372717476,
+              1.0125432395849
+            ]
+          }
+        },
+        "median_replay_ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9980842911877394,
+            "ci95": [
+              0.9922779922779923,
+              1.0038610038610039
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 1.0028938930673035,
+            "ci95": [
+              0.9961685823754789,
+              1.0077220077220077
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.0048225998807394,
+            "ci95": [
+              1.001923076923077,
+              1.0087491972347098
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.009622923416027,
+            "ci95": [
+              1.0,
+              1.0163646805987847
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 1.0115384615384615,
+            "ci95": [
+              1.0076923076923077,
+              1.0154440154440154
+            ]
+          }
+        },
+        "build_ns": {
+          "R259_repeat/R259": {
+            "paired_median": 1.0031364397144102,
+            "ci95": [
+              0.8958043175487466,
+              1.025621548978936
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9193826077874704,
+            "ci95": [
+              0.9138279980616288,
+              0.9348830409356725
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9625101296240204,
+            "ci95": [
+              0.9171830177854274,
+              1.031999226604795
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 1.0148708832922784,
+            "ci95": [
+              0.9943690152922681,
+              1.0305263157894737
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 1.0171292913401557,
+            "ci95": [
+              0.9972401363034724,
+              1.1058202740074383
+            ]
+          }
+        }
+      },
+      "medians": {
+        "R259": {
+          "ns_per_op": 131.939453125,
+          "median_replay_ns_per_op": 129.75,
+          "build_ns": 271058.59375
+        },
+        "R259_repeat": {
+          "ns_per_op": 132.07421875,
+          "median_replay_ns_per_op": 129.5,
+          "build_ns": 272203.125
+        },
+        "block_tail": {
+          "ns_per_op": 132.34765625,
+          "median_replay_ns_per_op": 130.375,
+          "build_ns": 250496.09375
+        },
+        "cache_guard": {
+          "ns_per_op": 133.244140625,
+          "median_replay_ns_per_op": 131.0,
+          "build_ns": 272937.5
+        }
+      },
+      "signature": [
+        2591739975109394349,
+        [
+          {
+            "find_hits": 720,
+            "find_misses": 80,
+            "insert_inserted": 399,
+            "insert_already_exists": 1,
+            "update_updated": 299,
+            "update_not_found": 1,
+            "erase_erased": 299,
+            "erase_not_found": 1,
+            "scan_calls": 200,
+            "scan_rows": 3200
+          },
+          {
+            "initial_key_count": 8192,
+            "final_key_count": 8292,
+            "touched_keys": 1220
+          }
+        ]
+      ],
+      "observations": 64,
+      "sample_sha256": "26c65b09e55a287febbd8a5202aadf134dfaf1465767e0d08e3f1d4fe3ed8d08"
+    },
+    "words_16384_mixed_hotspot": {
+      "ratios": {
+        "ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9900026506591117,
+            "ci95": [
+              0.9830551642725867,
+              0.9965436285378897
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9857719834463521,
+            "ci95": [
+              0.9801899944882145,
+              0.9893332463465553
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9963054944650056,
+            "ci95": [
+              0.9922840386604268,
+              1.0003263281555932
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 0.9931345661346394,
+            "ci95": [
+              0.9841207734194137,
+              1.0006882989183874
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9982666735956865,
+            "ci95": [
+              0.992403001420199,
+              1.0083854118248883
+            ]
+          }
+        },
+        "median_replay_ns_per_op": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9957894550225154,
+            "ci95": [
+              0.9915611814345991,
+              1.0
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9915433025817064,
+            "ci95": [
+              0.9873417721518988,
+              0.9915611814345991
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 0.9957627118644068,
+            "ci95": [
+              0.9915254237288136,
+              1.0
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 0.9947101085749095,
+            "ci95": [
+              0.9833333333333333,
+              0.9968220338983051
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9978835955136705,
+            "ci95": [
+              0.9905018594007009,
+              1.0
+            ]
+          }
+        },
+        "build_ns": {
+          "R259_repeat/R259": {
+            "paired_median": 0.9872774486784911,
+            "ci95": [
+              0.9697357506813603,
+              1.0051645762429493
+            ]
+          },
+          "block_tail/R259": {
+            "paired_median": 0.9905416086133895,
+            "ci95": [
+              0.9853744661560853,
+              1.000287239390095
+            ]
+          },
+          "block_tail/R259_repeat": {
+            "paired_median": 1.0010433082910073,
+            "ci95": [
+              0.9936307240611829,
+              1.014282244352684
+            ]
+          },
+          "cache_guard/R259": {
+            "paired_median": 0.9819597349845107,
+            "ci95": [
+              0.9242295329930044,
+              0.9921662861948817
+            ]
+          },
+          "cache_guard/R259_repeat": {
+            "paired_median": 0.9801693050125468,
+            "ci95": [
+              0.9608314722556262,
+              0.9908439908216269
+            ]
+          }
+        }
+      },
+      "medians": {
+        "R259": {
+          "ns_per_op": 120.123046875,
+          "median_replay_ns_per_op": 118.5,
+          "build_ns": 327851.5625
+        },
+        "R259_repeat": {
+          "ns_per_op": 119.419921875,
+          "median_replay_ns_per_op": 118.0,
+          "build_ns": 325808.59375
+        },
+        "block_tail": {
+          "ns_per_op": 118.5234375,
+          "median_replay_ns_per_op": 117.5,
+          "build_ns": 326125.0
+        },
+        "cache_guard": {
+          "ns_per_op": 119.197265625,
+          "median_replay_ns_per_op": 117.875,
+          "build_ns": 322628.90625
+        }
+      },
+      "signature": [
+        4352182208582998702,
+        [
+          {
+            "find_hits": 720,
+            "find_misses": 80,
+            "insert_inserted": 399,
+            "insert_already_exists": 1,
+            "update_updated": 299,
+            "update_not_found": 1,
+            "erase_erased": 299,
+            "erase_not_found": 1,
+            "scan_calls": 200,
+            "scan_rows": 3200
+          },
+          {
+            "initial_key_count": 8192,
+            "final_key_count": 8292,
+            "touched_keys": 1220
+          }
+        ]
+      ],
+      "observations": 64,
+      "sample_sha256": "90378c4564ee3814b34e2dde39e69adc306ef6ef4791dd8a0c4e50eb9a4eb903"
+    }
+  }
+}

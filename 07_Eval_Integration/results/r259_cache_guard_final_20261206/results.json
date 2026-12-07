@@ -1,0 +1,984 @@
+{
+  "version": "r259_block_tail_cache_guard",
+  "selected_on": "2026-12-06",
+  "patch": {
+    "filename": "r259-cache-guard.patch",
+    "patch_sha256": "24d1347faa9a70fe0de0e8ad48cb3ef6597d967346e9c2968c617815e1aac5ef",
+    "base_path": "builds/tranco_f2_fast_20261114/parity_writable_slots_for_wide_diverse_roots",
+    "baseline_source_lock": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+    "candidate_path": "builds/tranco_f2_fast_20261114/r259_block_tail_cache_guard",
+    "candidate_source_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+    "file_count": 45,
+    "changed_files": [
+      "PARENT.json",
+      "SOURCE_LOCK.json",
+      "adapter/adapter_identity.hpp",
+      "adapter/source_identity.cmake",
+      "packages/f2_arena_local/benchmark-adapter.json",
+      "packages/f2_default_off/benchmark-adapter.json",
+      "source/local_index.hpp",
+      "source/local_page_ops.hpp"
+    ],
+    "locked_file_count": 38,
+    "applied_directory": "builds/tranco_f2_fast_20261114/evidence/dec06_r259_cache_guard_release/patched-r259",
+    "apply_check": "passed",
+    "apply": "passed",
+    "reverse_check": "passed",
+    "byte_identical_to_candidate": true,
+    "validation": {
+      "path": "builds/tranco_f2_fast_20261114/evidence/dec06_r259_cache_guard_release/patch-verification.json",
+      "sha256": "aaeaa9de4ed2763b08081e517f99299adbcbf97cf0fae67b8fcb5826b4323282"
+    }
+  },
+  "rebuild": {
+    "path": "builds/tranco_f2_fast_20261114/evidence/dec06_r259_cache_guard_release/rebuild-verification.json",
+    "sha256": "7b7b5aa8bff9d1a13597952d3df77bdcae2157157f0df88c7cfe6b75f03522d5"
+  },
+  "correctness": {
+    "rebuilt_cases": [
+      "tranco_262144_read80_insert20_proportional",
+      "tranco_16384_mixed_zipf",
+      "tranco_16384_mixed_hotspot",
+      "words_16384_mixed_hotspot"
+    ],
+    "sanitizer_summary": {
+      "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_san/summary.json",
+      "sha256": "96f8050ebc84fce6073ee04e9d9b628273372acb9c69cd8e94670236b1c81e62"
+    },
+    "sanitizer_tests": [
+      "f2_contract_off",
+      "f2_contract_on",
+      "f2_adapter_functional",
+      "f2_core_functional"
+    ]
+  },
+  "timings": {
+    "metric": "ns_per_op",
+    "parameters": [
+      [
+        "reserve_growth",
+        "on"
+      ],
+      [
+        "indexed_initial_load",
+        "off"
+      ]
+    ],
+    "builds": {
+      "R259": {
+        "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\parity_r259_build\\compact\\build\\string_index_static_runner.exe",
+        "identity": {
+          "schema": "string-index-build-identity/v1",
+          "adapter_manifest_sha256": "79450374a69267883075d3832300987b5f8d9d69662838be9efa201b7646e3fb",
+          "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "runner_sources_sha256": {
+            "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+            "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+            "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+          },
+          "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+          "adapter_declared_source_identity": {
+            "source_lock_sha256": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+            "arena_local": true,
+            "default_project_changed": false,
+            "local_insert_edits_blocks": true,
+            "lookup_default": "compact"
+          },
+          "external_source_git": {
+            "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+            "tracked_dirty": false,
+            "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+          },
+          "external_source_tree_sha256": null,
+          "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+          "compiler": {
+            "path": "D:/DevTools/mingw64/bin/g++.exe",
+            "id": "GNU",
+            "version": "15.2.0"
+          },
+          "configuration": {
+            "generator": "Ninja",
+            "build_type": "Release",
+            "cxx_standard": "17",
+            "cxx_extensions": false,
+            "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+            "cxx_release_flags": "-O3 -DNDEBUG",
+            "exe_linker_flags": "",
+            "cmake_arguments": [
+              "-DCMAKE_BUILD_TYPE=Release"
+            ]
+          },
+          "runner_binary_sha256": "fb74522b5843ad5cd1dcd68bb3f7e7f5d25d3cf5591d7bd23893ece7e80ada9c"
+        },
+        "source_lock": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a"
+      },
+      "R259_repeat": {
+        "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\parity_r259_build\\compact\\build\\string_index_static_runner.exe",
+        "identity": {
+          "schema": "string-index-build-identity/v1",
+          "adapter_manifest_sha256": "79450374a69267883075d3832300987b5f8d9d69662838be9efa201b7646e3fb",
+          "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "runner_sources_sha256": {
+            "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+            "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+            "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+          },
+          "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+          "adapter_declared_source_identity": {
+            "source_lock_sha256": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+            "arena_local": true,
+            "default_project_changed": false,
+            "local_insert_edits_blocks": true,
+            "lookup_default": "compact"
+          },
+          "external_source_git": {
+            "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+            "tracked_dirty": false,
+            "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+          },
+          "external_source_tree_sha256": null,
+          "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+          "compiler": {
+            "path": "D:/DevTools/mingw64/bin/g++.exe",
+            "id": "GNU",
+            "version": "15.2.0"
+          },
+          "configuration": {
+            "generator": "Ninja",
+            "build_type": "Release",
+            "cxx_standard": "17",
+            "cxx_extensions": false,
+            "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+            "cxx_release_flags": "-O3 -DNDEBUG",
+            "exe_linker_flags": "",
+            "cmake_arguments": [
+              "-DCMAKE_BUILD_TYPE=Release"
+            ]
+          },
+          "runner_binary_sha256": "fb74522b5843ad5cd1dcd68bb3f7e7f5d25d3cf5591d7bd23893ece7e80ada9c"
+        },
+        "source_lock": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a"
+      },
+      "cache_guard": {
+        "executable": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\dec05_r259_zipf_guard_rel\\compact\\build\\string_index_static_runner.exe",
+        "identity": {
+          "schema": "string-index-build-identity/v1",
+          "adapter_manifest_sha256": "9d678f8d4bb3b025fd84d5f9973ef6260e5e76b5819cceb639cadeb403010b22",
+          "runner_harness_sha256": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+          "runner_header_sha256": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+          "runner_sources_sha256": {
+            "src/unified/runner.cpp": "511e3c190c8155c1de1856a1d744eecab5f037488ab5c35a1555b83b553cfaf3",
+            "src/unified/runner.h": "9f3b0b658da7caf143dc14822a6de5772fa5d497dbb7b4fcabe2fe9f1adc64f7",
+            "src/unified/windows_point_clock.hpp": "981806db91f1a81c7137a6ff9b06a24fb709169065fef07c0ef5584d8686c1a3"
+          },
+          "index_contract_sha256": "3587addd4e4fda743975534a95173ccb8d09d38029f5239ff3998574b45c3a39",
+          "adapter_declared_source_identity": {
+            "source_lock_sha256": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+            "arena_local": true,
+            "default_project_changed": false,
+            "local_insert_edits_blocks": true,
+            "lookup_default": "compact"
+          },
+          "external_source_git": {
+            "commit": "0b0181b69ba7e1ff573c4ca3806ae24e4f19afe8",
+            "tracked_dirty": false,
+            "scope": "tracked files below adapter source_dir; excludes untracked files and external dependencies"
+          },
+          "external_source_tree_sha256": null,
+          "external_source_identity_note": "External source trees are not recursively hashed; provide immutable source_identity in the adapter manifest when available.",
+          "compiler": {
+            "path": "D:/DevTools/mingw64/bin/g++.exe",
+            "id": "GNU",
+            "version": "15.2.0"
+          },
+          "configuration": {
+            "generator": "Ninja",
+            "build_type": "Release",
+            "cxx_standard": "17",
+            "cxx_extensions": false,
+            "cxx_flags": "-O3 -UNDEBUG -march=x86-64 -msse4.2",
+            "cxx_release_flags": "-O3 -DNDEBUG",
+            "exe_linker_flags": "",
+            "cmake_arguments": [
+              "-DCMAKE_BUILD_TYPE=Release"
+            ]
+          },
+          "runner_binary_sha256": "c6f6b726255b496288c614337beba92afe4952b4e804ec201f9759bfb0c5190d"
+        },
+        "source_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d"
+      }
+    },
+    "rounds": {
+      "main": {
+        "cpu": 11,
+        "topology": {
+          "11": {
+            "processor_group": 0,
+            "core_index": 11,
+            "last_level_cache_index": 0,
+            "numa_node_index": 0,
+            "efficiency_class": 1
+          }
+        },
+        "blocks": 16,
+        "seed": 2026421970,
+        "plan": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/plan.json",
+          "sha256": "428e2fe4130603ed5e113cfea7254fbdb3eb7603dfc86c683b0c2e7f04375700"
+        },
+        "summary": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/summary.json",
+          "sha256": "0aafe17ffef91c12c9f9cd8136b2aa2f98bebb28fd074735695b8af5098be83e"
+        },
+        "verified": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/verified.json",
+          "sha256": "31efcb151edcd85cb94dd90a04035fb3a383192556a25582c81b9aa074dede9d"
+        },
+        "cases": {
+          "tranco_262144_read80_insert20_proportional": {
+            "initial_rows": 131072,
+            "operations": 128000,
+            "workload": "read80_insert20_proportional",
+            "input_sha256": {
+              "rows": "06d1de3231b466b74a0ec935e0db236a5e3b87b02e832dc5599e00b7c059caae",
+              "trace": "a22af9a0c2439827250762c3779e93a2b7f276e09ed9c8471be131c179047276"
+            },
+            "repeats_per_process": 32,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/tranco_262144_read80_insert20_proportional.jsonl",
+              "sha256": "ff228b963aeea285a57e226af45719ba79dbb27323ace2fcad23ff061c583834"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 80.633056640625,
+                "median_replay_ns_per_op": 80.18359375,
+                "build_ns": 4875546.875
+              },
+              "R259_repeat": {
+                "ns_per_op": 80.8228759765625,
+                "median_replay_ns_per_op": 80.234375,
+                "build_ns": 4936187.5
+              },
+              "cache_guard": {
+                "ns_per_op": 74.3580322265625,
+                "median_replay_ns_per_op": 73.98828125,
+                "build_ns": 4899281.25
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9236812378602448,
+                  "ci95": [
+                    0.903716433206504,
+                    0.9353162209642787
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9154179986723763,
+                  "ci95": [
+                    0.904363388185334,
+                    0.9357598126543576
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9282053740996146,
+                  "ci95": [
+                    0.9141649664820752,
+                    0.9403852786126028
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9180059768783116,
+                  "ci95": [
+                    0.9111305797236964,
+                    0.9335849426526811
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.010705588636978,
+                  "ci95": [
+                    0.988810372688332,
+                    1.0275665522378392
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9924899610899404,
+                  "ci95": [
+                    0.9689632662779686,
+                    1.015720571856342
+                  ]
+                }
+              }
+            }
+          },
+          "tranco_16384_mixed_zipf": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_zipf",
+            "input_sha256": {
+              "rows": "44e14f68fd374de26c3186e617416dc486f6a0c9d03270698840e754ec88ea2b",
+              "trace": "cce4d488e4fb24e1c8457a3c86b002580f23677382483cef91737791768b19f0"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/tranco_16384_mixed_zipf.jsonl",
+              "sha256": "f02acf0f864dae86e818157c630de4264b75dbe2e45e78f44d260e9594cea55e"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 127.234375,
+                "median_replay_ns_per_op": 125.375,
+                "build_ns": 249789.0625
+              },
+              "R259_repeat": {
+                "ns_per_op": 128.74609375,
+                "median_replay_ns_per_op": 126.875,
+                "build_ns": 245960.9375
+              },
+              "cache_guard": {
+                "ns_per_op": 127.578125,
+                "median_replay_ns_per_op": 125.0,
+                "build_ns": 253152.34375
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0036241256289915,
+                  "ci95": [
+                    0.9922243311087982,
+                    1.0087329506881442
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9896656412572808,
+                  "ci95": [
+                    0.9857038790748498,
+                    0.9954322604220591
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0,
+                  "ci95": [
+                    0.9960159362549801,
+                    1.002004008016032
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.984313725490196,
+                  "ci95": [
+                    0.984251968503937,
+                    0.9881422924901185
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.01474675807325,
+                  "ci95": [
+                    1.0078263852078202,
+                    1.0311857544991618
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.032288734274304,
+                  "ci95": [
+                    1.0192034812222117,
+                    1.0391608446783256
+                  ]
+                }
+              }
+            }
+          },
+          "tranco_16384_mixed_hotspot": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_hotspot",
+            "input_sha256": {
+              "rows": "44e14f68fd374de26c3186e617416dc486f6a0c9d03270698840e754ec88ea2b",
+              "trace": "3fbc1fc799060c410a81c6d36335b2e708a3a14333c6298ac6a666bf95e500cd"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/tranco_16384_mixed_hotspot.jsonl",
+              "sha256": "26c65b09e55a287febbd8a5202aadf134dfaf1465767e0d08e3f1d4fe3ed8d08"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 131.939453125,
+                "median_replay_ns_per_op": 129.75,
+                "build_ns": 271058.59375
+              },
+              "R259_repeat": {
+                "ns_per_op": 132.07421875,
+                "median_replay_ns_per_op": 129.5,
+                "build_ns": 272203.125
+              },
+              "cache_guard": {
+                "ns_per_op": 133.244140625,
+                "median_replay_ns_per_op": 131.0,
+                "build_ns": 272937.5
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0044859964590165,
+                  "ci95": [
+                    0.9938067589697782,
+                    1.0162078417351925
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0052230683659364,
+                  "ci95": [
+                    0.9902146372717476,
+                    1.0125432395849
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.009622923416027,
+                  "ci95": [
+                    1.0,
+                    1.0163646805987847
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0115384615384615,
+                  "ci95": [
+                    1.0076923076923077,
+                    1.0154440154440154
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0148708832922784,
+                  "ci95": [
+                    0.9943690152922681,
+                    1.0305263157894737
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0171292913401557,
+                  "ci95": [
+                    0.9972401363034724,
+                    1.1058202740074383
+                  ]
+                }
+              }
+            }
+          },
+          "words_16384_mixed_hotspot": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_hotspot",
+            "input_sha256": {
+              "rows": "15624db0556e74708c463ca570730eab03b722760de6f630d709f5cafd050a9b",
+              "trace": "5baf976c8a134b3ea62de9b48c681a5db1df7cfa8d2ed164579198b2ed430ba4"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_main/words_16384_mixed_hotspot.jsonl",
+              "sha256": "90378c4564ee3814b34e2dde39e69adc306ef6ef4791dd8a0c4e50eb9a4eb903"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 120.123046875,
+                "median_replay_ns_per_op": 118.5,
+                "build_ns": 327851.5625
+              },
+              "R259_repeat": {
+                "ns_per_op": 119.419921875,
+                "median_replay_ns_per_op": 118.0,
+                "build_ns": 325808.59375
+              },
+              "cache_guard": {
+                "ns_per_op": 119.197265625,
+                "median_replay_ns_per_op": 117.875,
+                "build_ns": 322628.90625
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9931345661346394,
+                  "ci95": [
+                    0.9841207734194137,
+                    1.0006882989183874
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9982666735956865,
+                  "ci95": [
+                    0.992403001420199,
+                    1.0083854118248883
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9947101085749095,
+                  "ci95": [
+                    0.9833333333333333,
+                    0.9968220338983051
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9978835955136705,
+                  "ci95": [
+                    0.9905018594007009,
+                    1.0
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9819597349845107,
+                  "ci95": [
+                    0.9242295329930044,
+                    0.9921662861948817
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9801693050125468,
+                  "ci95": [
+                    0.9608314722556262,
+                    0.9908439908216269
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "confirm": {
+        "cpu": 12,
+        "topology": {
+          "12": {
+            "processor_group": 0,
+            "core_index": 12,
+            "last_level_cache_index": 0,
+            "numa_node_index": 0,
+            "efficiency_class": 1
+          }
+        },
+        "blocks": 16,
+        "seed": 2026422100,
+        "plan": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/plan.json",
+          "sha256": "f620fa69db267c3dc3f97f484d63b8d202751848e2c37025a77dd92839a89fd1"
+        },
+        "summary": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/summary.json",
+          "sha256": "85ab509438f550062c88139f233a5cc3f1b30135e7f1fb2c96ead21bf2bea98f"
+        },
+        "verified": {
+          "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/verified.json",
+          "sha256": "31efcb151edcd85cb94dd90a04035fb3a383192556a25582c81b9aa074dede9d"
+        },
+        "cases": {
+          "tranco_262144_read80_insert20_proportional": {
+            "initial_rows": 131072,
+            "operations": 128000,
+            "workload": "read80_insert20_proportional",
+            "input_sha256": {
+              "rows": "06d1de3231b466b74a0ec935e0db236a5e3b87b02e832dc5599e00b7c059caae",
+              "trace": "a22af9a0c2439827250762c3779e93a2b7f276e09ed9c8471be131c179047276"
+            },
+            "repeats_per_process": 32,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/tranco_262144_read80_insert20_proportional.jsonl",
+              "sha256": "9f90bc80a61830e8aca43208996a73438d421fde65769a7fb149e8957fd5c88a"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 81.014404296875,
+                "median_replay_ns_per_op": 80.10546875,
+                "build_ns": 5019953.125
+              },
+              "R259_repeat": {
+                "ns_per_op": 81.020751953125,
+                "median_replay_ns_per_op": 80.359375,
+                "build_ns": 4996109.375
+              },
+              "cache_guard": {
+                "ns_per_op": 74.4222412109375,
+                "median_replay_ns_per_op": 73.66796875,
+                "build_ns": 4949093.75
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9143968645229115,
+                  "ci95": [
+                    0.9046734542739648,
+                    0.9424547101449275
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9161199460722793,
+                  "ci95": [
+                    0.901727240949968,
+                    0.9398556731936971
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9216015341190151,
+                  "ci95": [
+                    0.9179750550256787,
+                    0.9320359577200434
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9211520642437969,
+                  "ci95": [
+                    0.9059023560845275,
+                    0.9373260437375746
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9812363300740885,
+                  "ci95": [
+                    0.972301751115254,
+                    0.9993670805959569
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9889252915989719,
+                  "ci95": [
+                    0.970459505110407,
+                    1.0077339294399776
+                  ]
+                }
+              }
+            }
+          },
+          "tranco_16384_mixed_zipf": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_zipf",
+            "input_sha256": {
+              "rows": "44e14f68fd374de26c3186e617416dc486f6a0c9d03270698840e754ec88ea2b",
+              "trace": "cce4d488e4fb24e1c8457a3c86b002580f23677382483cef91737791768b19f0"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/tranco_16384_mixed_zipf.jsonl",
+              "sha256": "6d6f9a13114b0959a046880336f86eb15a3cc4393d677620816d1ded55f333b9"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 126.4375,
+                "median_replay_ns_per_op": 125.0,
+                "build_ns": 254988.28125
+              },
+              "R259_repeat": {
+                "ns_per_op": 127.3671875,
+                "median_replay_ns_per_op": 125.625,
+                "build_ns": 242226.5625
+              },
+              "cache_guard": {
+                "ns_per_op": 127.24609375,
+                "median_replay_ns_per_op": 125.375,
+                "build_ns": 264968.75
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0041816161403625,
+                  "ci95": [
+                    0.9981151314773044,
+                    1.015646828723107
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9966193337678373,
+                  "ci95": [
+                    0.9856584889539851,
+                    1.0111240857968165
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.004008032128514,
+                  "ci95": [
+                    1.0,
+                    1.0100200400801602
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9980099325159205,
+                  "ci95": [
+                    0.9920634920634921,
+                    1.00398406374502
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0397095180039413,
+                  "ci95": [
+                    0.9595581737849779,
+                    1.0536796536796538
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.097743426076336,
+                  "ci95": [
+                    1.0119280588947908,
+                    1.116190165005718
+                  ]
+                }
+              }
+            }
+          },
+          "tranco_16384_mixed_hotspot": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_hotspot",
+            "input_sha256": {
+              "rows": "44e14f68fd374de26c3186e617416dc486f6a0c9d03270698840e754ec88ea2b",
+              "trace": "3fbc1fc799060c410a81c6d36335b2e708a3a14333c6298ac6a666bf95e500cd"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/tranco_16384_mixed_hotspot.jsonl",
+              "sha256": "64f8e0b08fe19c5a71796d3e2b57724a031bf6c4b8a1a7f82ca07d6eb4256f45"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 131.47265625,
+                "median_replay_ns_per_op": 129.5,
+                "build_ns": 240750.0
+              },
+              "R259_repeat": {
+                "ns_per_op": 132.458984375,
+                "median_replay_ns_per_op": 130.5,
+                "build_ns": 246382.8125
+              },
+              "cache_guard": {
+                "ns_per_op": 132.13671875,
+                "median_replay_ns_per_op": 129.75,
+                "build_ns": 246039.0625
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0084190007987504,
+                  "ci95": [
+                    1.0012960999175209,
+                    1.0163112045659357
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0005414232872742,
+                  "ci95": [
+                    0.9913748111520319,
+                    1.007643871723532
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0,
+                  "ci95": [
+                    0.9961538461538462,
+                    1.0155642023346303
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9961464211464212,
+                  "ci95": [
+                    0.9895217899970752,
+                    1.0
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0058611121002716,
+                  "ci95": [
+                    0.9854323503966758,
+                    1.0165810142538543
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9975137058597485,
+                  "ci95": [
+                    0.9763873230615057,
+                    1.0496857133832402
+                  ]
+                }
+              }
+            }
+          },
+          "words_16384_mixed_hotspot": {
+            "initial_rows": 8192,
+            "operations": 2000,
+            "workload": "mixed_hotspot",
+            "input_sha256": {
+              "rows": "15624db0556e74708c463ca570730eab03b722760de6f630d709f5cafd050a9b",
+              "trace": "5baf976c8a134b3ea62de9b48c681a5db1df7cfa8d2ed164579198b2ed430ba4"
+            },
+            "repeats_per_process": 128,
+            "measured_processes": 48,
+            "original_sample_log": {
+              "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_confirm/words_16384_mixed_hotspot.jsonl",
+              "sha256": "c43938aa12a854a74ff05896580d6e2043bbd3b45970b00c8c53ebe763905276"
+            },
+            "median_per_process": {
+              "R259": {
+                "ns_per_op": 119.287109375,
+                "median_replay_ns_per_op": 118.0,
+                "build_ns": 323156.25
+              },
+              "R259_repeat": {
+                "ns_per_op": 118.814453125,
+                "median_replay_ns_per_op": 118.0,
+                "build_ns": 317105.46875
+              },
+              "cache_guard": {
+                "ns_per_op": 119.130859375,
+                "median_replay_ns_per_op": 117.5,
+                "build_ns": 326937.5
+              }
+            },
+            "ratios": {
+              "ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9976592847892283,
+                  "ci95": [
+                    0.991022598007933,
+                    1.0055604909025104
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0004069024784563,
+                  "ci95": [
+                    0.9969948621837335,
+                    1.004816574294009
+                  ]
+                }
+              },
+              "median_replay_ns_per_op": {
+                "cache_guard/R259": {
+                  "paired_median": 0.9957536963577354,
+                  "ci95": [
+                    0.9915611814345991,
+                    1.0
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 0.9957582136816726,
+                  "ci95": [
+                    0.9936440677966102,
+                    1.0042372881355932
+                  ]
+                }
+              },
+              "build_ns": {
+                "cache_guard/R259": {
+                  "paired_median": 1.0046878561042958,
+                  "ci95": [
+                    0.9922210105416213,
+                    1.0105501493400135
+                  ]
+                },
+                "cache_guard/R259_repeat": {
+                  "paired_median": 1.0230040140918346,
+                  "ci95": [
+                    1.00997161365456,
+                    1.0364130434782608
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "path_replay": {
+    "baseline": {
+      "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_paths/summary.json",
+      "sha256": "289ee84eed61788069cc0cd80b4d8a78c967e88335b08420245a1d11e7235e72"
+    },
+    "candidate": {
+      "path": "builds/tranco_f2_fast_20261114/evidence/dec05_r259_zipf_guard_paths/summary.json",
+      "sha256": "e2f2d5abcaab7e76f854c3c61c64120ed9cd78f9c1463cb6a981460c55eec2ff"
+    },
+    "cases": {
+      "tranco_262144_read80_insert20_proportional": {
+        "R259": {
+          "peak_requested_bytes": 7491038,
+          "initial_block_tails": 0
+        },
+        "cache_guard": {
+          "peak_requested_bytes": 7491038,
+          "initial_block_tails": 191
+        }
+      },
+      "tranco_16384_mixed_zipf": {
+        "R259": {
+          "peak_requested_bytes": 443715,
+          "initial_block_tails": 0
+        },
+        "cache_guard": {
+          "peak_requested_bytes": 443715,
+          "initial_block_tails": 0
+        }
+      },
+      "tranco_16384_mixed_hotspot": {
+        "R259": {
+          "peak_requested_bytes": 452589,
+          "initial_block_tails": 0
+        },
+        "cache_guard": {
+          "peak_requested_bytes": 452589,
+          "initial_block_tails": 0
+        }
+      },
+      "words_16384_mixed_hotspot": {
+        "R259": {
+          "peak_requested_bytes": 417259,
+          "initial_block_tails": 0
+        },
+        "cache_guard": {
+          "peak_requested_bytes": 417259,
+          "initial_block_tails": 0
+        }
+      }
+    }
+  },
+  "tranco_16k_build_followup": {
+    "path": "07_Eval_Integration/results/r259_zipf_bulk_load_20261206/results.json",
+    "sha256": "26ad9a1668bc3e22631bc6ffbdd3acd63e66a608d399860c5454606bab95fa66"
+  }
+}

@@ -1,5 +1,9 @@
 # Eval Integration（本轮）：统一接口接入与读性能基线
 
+## 当前 R259 定版
+
+2026 年 12 月 7 日采用 `r259_untracked_growth_final`。原版 R259 的完整补丁、长纯插复测和四条负载的同场对比一并归档。[定版记录](results/r259_untracked_growth_final_20261207/REPORT.md) · [源码和构建清单](results/r259_untracked_growth_final_20261207/release.json)
+
 ## 当前阅读入口（2026-10-11）
 
 - **最新一轮（10月18日）**：[E2 全库无放回泛化与空间账本](RESULTS_E2_GENERALIZATION_20261018.md)、

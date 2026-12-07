@@ -1,0 +1,4 @@
+{
+  "source_lock": "5cf95e45bc84793da04ccdcb89c80898f5dfeb0265c3b8a358ed6862bb1f5527",
+  "change": "Apply bounded writable hints to wide roots with varied numeric heads and longer keys"
+}

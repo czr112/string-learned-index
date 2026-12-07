@@ -1,0 +1,27 @@
+{
+  "version": "r259_untracked_growth_final",
+  "date": "2026-12-07",
+  "status": "current",
+  "source": {
+    "path": "builds/tranco_f2_fast_20261114/r259_untracked_growth_final",
+    "source_lock": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b"
+  },
+  "performance_tested_binary": {
+    "path": "builds/tranco_f2_fast_20261114/evidence/dec07_arena_optimization/untracked/release/build/string_index_static_runner.exe",
+    "sha256": "3093d2cd4360ce7c8c86af2dabd786bf4ff3cb2f16126367e28959f95863c605"
+  },
+  "original_r259_lock": "ce97f46612c6cf3def45ba910a1cce9e286c1364d4712b95e4125572ba76593a",
+  "supersedes_cache_guard_lock": "f220bcddb80b2e6ba53783eda0bb9bb4dead681fd16d1d77fb07d262c825a76d",
+  "patch": {
+    "path": "07_Eval_Integration/results/r259_untracked_growth_final_20261207/r259-untracked-growth.patch",
+    "sha256": "c0cbb507840e7ebf3fde791ec6571f076cb9cd5283dc1ccce2743ce936007074"
+  },
+  "report": {
+    "path": "07_Eval_Integration/results/r259_untracked_growth_final_20261207/REPORT.md",
+    "sha256": "f37d11f4193415a1cce3da3e2e580e78422bb512d0517ee7ab791b749cf3cb4c"
+  },
+  "results": {
+    "path": "07_Eval_Integration/results/r259_untracked_growth_final_20261207/results.json",
+    "sha256": "f1d3c46e61cd956eadfb0f2d37c6e87effa5a9022f9365d746c8566998caef38"
+  }
+}

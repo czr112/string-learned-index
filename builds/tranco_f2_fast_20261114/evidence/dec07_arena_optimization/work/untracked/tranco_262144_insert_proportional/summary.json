@@ -1,0 +1,63 @@
+{
+  "source_lock": "550baff8cb5d596b282978b8d4418a3e4c53b21cb05891e4fd0a29b3fd760e5b",
+  "exe_sha256": "36e1a4b60b5be10c801f9733cf0f879967390ced2a53b67f2bf80673a17779c1",
+  "cell": {
+    "mixed": true,
+    "operations": 128000,
+    "rows_sha256": "06d1de3231b466b74a0ec935e0db236a5e3b87b02e832dc5599e00b7c059caae",
+    "trace_sha256": "4b8155df76a1b4abb7124acadedd28532c6d7e4d21d42cdcd3c2683d6b27bb57",
+    "rows": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\long_growth_inputs\\tranco_262144_insert_proportional\\rows.bin",
+    "trace": "D:\\StringLearnedIndex_Workspace\\builds\\tranco_f2_fast_20261114\\evidence\\long_growth_inputs\\tranco_262144_insert_proportional\\operations.bin",
+    "initial_rows": 131072,
+    "corpus": "tranco",
+    "dataset": "tranco_262144",
+    "workload": "insert_proportional",
+    "input_source": "../../compact_probe_inputs.json",
+    "input_source_sha256": "ed0b023923fe9e4430ca0f2e11a93e06c86d7d880e7cd8711aee741cb98e19bd",
+    "measurement": {
+      "repeats": 4,
+      "latency_samples": 0
+    }
+  },
+  "result": {
+    "initial_bytes": 5477627,
+    "peak_bytes": 12420979,
+    "final_bytes": 12349288,
+    "core_object_bytes": 2360,
+    "rows": 259071,
+    "signature": 11504345487993794340,
+    "page_count": 249,
+    "canonical": 59,
+    "initial_allocation_requests": 2573,
+    "mutation_allocation_requests": 3599,
+    "arena_grows": 193,
+    "block_splits": 12061,
+    "root_publications": 58,
+    "find_work": {
+      "requests": 0,
+      "leaf_searches": 0,
+      "coarse_ties": 0,
+      "exact_fence_comparisons": 0,
+      "predecessor_corrections": 0,
+      "arena_relocations": 0,
+      "tail_arena_growths": 0,
+      "arena_bytes_copied": 0,
+      "block_pool_growths": 0,
+      "tail_block_growths": 0,
+      "block_bytes_copied": 0
+    },
+    "write_work": {
+      "requests": 128000,
+      "leaf_searches": 128090,
+      "coarse_ties": 3761,
+      "exact_fence_comparisons": 5116,
+      "predecessor_corrections": 2135,
+      "arena_relocations": 193,
+      "tail_arena_growths": 0,
+      "arena_bytes_copied": 1957761,
+      "block_pool_growths": 436,
+      "tail_block_growths": 435,
+      "block_bytes_copied": 1880064
+    }
+  }
+}
